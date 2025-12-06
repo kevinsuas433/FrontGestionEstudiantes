@@ -1,0 +1,89 @@
+/*
+ * Author: Kevin Suasnavas
+ * Fecha: 5-12-2025
+ * Version: 1.0
+ * Descripción: Archivo de estilos globales para la aplicación Vue.js.
+ *              Define estilos base, reset CSS y mejoras visuales generales
+ *              que se aplican a toda la aplicación.
+ */
+
+/* Importación de estilos base adicionales */
+@import './base.css';
+
+/*
+ * Reset global de márgenes, rellenos y modelo de caja
+ * @rule * Aplica a todos los elementos del DOM
+ * @property box-sizing Define que el ancho y alto incluyan padding y border
+ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/*
+ * Configuración base para elementos HTML y body
+ * @rule html, body Asegura que ocupen el 100% del viewport
+ */
+html, body {
+    height: 100%;
+    width: 100%;
+}
+
+/*
+ * Estilos base para el elemento body
+ * @property font-family Define la familia de fuentes principal
+ * @property background-color Color de fondo de la aplicación
+ * @property color Color de texto principal
+ * @property overflow-x Oculta el scroll horizontal para prevenir desbordamientos
+ */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+    color: #333;
+    overflow-x: hidden;
+}
+
+/*
+ * Contenedor principal de la aplicación Vue.js
+ * @rule #app Define el contenedor donde se monta la aplicación
+ * @property min-height Asegura que ocupe al menos el 100% del viewport
+ * @property display Flexbox para layout flexible
+ * @property flex-direction Organiza los elementos en columna
+ */
+#app {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* 
+ * Mejoras visuales para elementos de formulario de Bootstrap
+ * @rule .form-control:focus Estilos cuando un campo de formulario recibe foco
+ * @property border-color Cambia el color del borde al color primario de Bootstrap
+ * @property box-shadow Agrega un efecto de sombra sutil alrededor del campo
+ */
+.form-control:focus {
+    border-color: #0d6efd;
+    box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25);
+}
+
+/*
+ * Clase para fijar el footer al fondo de la página
+ * @rule .footer-fixed Utiliza margin-top: auto para empujar el footer hacia abajo
+ */
+.footer-fixed {
+    margin-top: auto;
+}
+
+/*
+ * Asegura que los contenedores fluidos de Bootstrap usen todo el ancho disponible
+ * @rule .container-fluid Contenedores que ocupan el 100% del ancho
+ * @property width Ancho completo
+ * @property padding-right, padding-left Elimina el padding lateral para usar todo el espacio
+ */
+.container-fluid {
+    width: 100%;
+    padding-right: 0;
+    padding-left: 0;
+}
